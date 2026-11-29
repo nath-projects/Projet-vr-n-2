@@ -1,0 +1,6 @@
+{
+  "name": "SpatialDeck WebXR",
+  "description": "Immersive WebXR augmented reality workspace that transforms a smartphone into an AR headset with live camera passthrough, real-time 120 FPS WebRTC PC screen streaming, spatial anchoring, and articulated 3D hand tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
